@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Env / credenciais
+.env
+.env.*
+
+# DB local (ajuste conforme seu projeto)
+db/*.sqlite*
+db/*.db
+db/__pycache__/
+
+# Node (se houver front no mesmo repo)
+node_modules/
+dist/
+build/
+
+# SO
+.DS_Store
+Thumbs.db
